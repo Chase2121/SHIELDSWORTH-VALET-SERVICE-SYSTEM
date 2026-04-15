@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Valet Service System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>SHIELDSWORTH VALET SYSTEM</h1>
+</header>
+
+<main>
+
+  <!-- PARK VEHICLE -->
+  <section class="card">
+    <h2>Park Vehicle</h2>
+
+    <div class="form-grid">
+      <input id="plate" placeholder="Plate Number">
+      <input id="make" placeholder="Make">
+      <input id="model" placeholder="Model">
+      <input id="year" placeholder="Year">
+      <input id="color" placeholder="Color">
+      <input id="damage" placeholder="Damage (optional)">
+      <input id="phone" placeholder="Phone Number">
+    </div>
+
+    <button class="btn primary" onclick="addVehicle()">Park Vehicle</button>
+  </section>
+
+  <!-- REQUEST -->
+  <section class="card">
+    <h2>Request Vehicle</h2>
+
+    <div class="request-box">
+      <input id="requestInput" placeholder="Plate, Make or Color">
+      <button class="btn warning" onclick="requestVehicle()">Request</button>
+    </div>
+  </section>
+
+  <!-- VEHICLE LIST -->
+  <section class="card">
+    <h2>Vehicles</h2>
+
+    <input id="search" placeholder="Search vehicles..." onkeyup="renderVehicles()">
+
+    <table>
+      <thead>
+        <tr>
+          <th>Plate</th>
+          <th>Car</th>
+          <th>Color</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="vehicleList"></tbody>
+    </table>
+
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

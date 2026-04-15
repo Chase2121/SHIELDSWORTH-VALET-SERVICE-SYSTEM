@@ -1,0 +1,101 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: #111;
+  font-weight: 500;
+
+  background: url("bg.jpeg") no-repeat center center fixed;
+  background-size: cover;
+  background-color: black;
+}
+
+
+/* HEADER */
+header {
+  background: white;
+  padding: 15px;
+  text-align: center;
+  border-bottom: 2px solid #ddd;
+}
+
+h1 {
+  margin: 0;
+  font-weight: 700;
+}
+
+h2 {
+  font-weight: 700;
+}
+
+/* MAIN */
+main {
+  width: 90%;
+  max-width: 1000px;
+  margin: 20px auto;
+}
+
+/* CARD */
+.card {
+  background: rgba(255,255,255,0.95);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+}
+
+/* FORM */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+input {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-weight: 600;
+}
+
+/* BUTTONS */
+.btn {
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.primary { background: #2563eb; color: white; }
+.warning { background: #f59e0b; color: white; }
+.success { background: #16a34a; color: white; }
+.danger { background: #dc2626; color: white; }
+
+/* REQUEST */
+.request-box {
+  display: flex;
+  gap: 10px;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #eef2ff;
+  padding: 12px;
+  font-weight: 700;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  font-weight: 600;
+}
+
+/* STATUS */
+.status-parked { color: gray; font-weight: 700; }
+.status-requested { color: orange; font-weight: 700; }
+.status-ready { color: green; font-weight: 700; }
