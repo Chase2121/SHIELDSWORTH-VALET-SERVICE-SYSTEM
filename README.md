@@ -32,4 +32,20 @@ A simple web-based valet parking system that allows attendants to manage multipl
 
 ---
 
-## 📂 Project Files
+## 🎯 Purpose
+
+This project was built to practice JavaScript DOM manipulation and simulate a real-world valet parking system.
+
+---
+
+## 🔮 Future Updates
+
+- Add database storage  
+- User authentication  
+- Dashboard analytics  
+
+---
+
+## 👨‍💻 Author
+
+DANIEL DIKE
